@@ -1,0 +1,6 @@
+{
+  "name": "HR-07: 360-Degree Feedback Synthesizer & Evidence Engine",
+  "description": "Evidence-based 360-degree performance feedback synthesizer, 7-stage verification chain, responsible AI audit, and 90-day 70-20-10 development plan builder.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
